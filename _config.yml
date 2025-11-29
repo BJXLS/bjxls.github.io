@@ -4,13 +4,13 @@ longtitle:        BJXLS
 author:           bjxls
 email:            gh1999bj@163.com
 description: >
-  Build Jekyll site with the GitBook style.
+  Code is cheao. Show me the talk.
 
 version:          1.0
 gitbook_version:  3.2.3
 
 url:              'https://bjxls.github.io'
-baseurl:          '/jekyll-gitbook'
+baseurl:          '/bjxls'
 rss:              RSS
 
 # bootstrap: use the remote theme for the site itself
